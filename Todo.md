@@ -22,7 +22,7 @@
 | Étudiant 2 : numéro étudiant |ETU004761|
 | Étudiant 2 : user Git |andrearahanitriniarivo |
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite (imposé par le sujet technique) |
-| Lien du dépôt Git | |
+| Lien du dépôt Git | https://github.com/HAINGOTIANASTEPHANIE/Moto |
 | Date de dernière mise à jour | 14/12/2026 |
 
 ## Avancement global
