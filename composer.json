@@ -1,0 +1,37 @@
+{
+    "name": "app/projet-livraison",
+    "description": "Application de gestion des livraisons avec FlightPHP et SQLite",
+    "keywords": [
+        "microframework",
+        "rest",
+        "restapi",
+        "simple",
+        "easy",
+        "lite",
+		"boilerplate",
+		"skeleton"
+    ],
+    "homepage": "https://docs.flightphp.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "n0nag0n",
+            "email": "n0nag0n@sky-9.com",
+			"role": "lead"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "ext-json": "*",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "flightphp/core": "^3.0"
+    },
+    "config": {
+        "process-timeout": 0,
+        "sort-packages": true
+    },
+    "scripts": {
+        "start": "php -S localhost:8000 -t public"
+    }
+}
